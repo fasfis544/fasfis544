@@ -64,15 +64,9 @@ Soy **desarrollador Full Stack Junior** y estudiante de la **Tecnicatura Univers
 
 Trabajo Final Integrador en UTN Avellaneda, desarrollado en un equipo de cuatro personas (Grupo Error-404). La app conecta lo que hace el cliente con el trabajo del personal: escanear el QR de la mesa, pedir desde la carta, preparar el pedido entre cocina y bar y cerrar la cuenta con propina, pago simulado y factura PDF. También incluye pedidos a domicilio, chat y notificaciones push.
 
-**Mis aportes al equipo**
-
-- Mejoré la lista de espera y el flujo de confirmación de mesa por QR.
-- Implementé componentes reutilizables para listas y tarjetas de la carta, las reservas y los pedidos.
-- Ajusté las reglas de descuentos de los minijuegos y simplifiqué el formulario de encuestas. Sumé pruebas automatizadas para estos flujos.
-
 `Flutter` `Dart` `Riverpod` `Supabase` `PostgreSQL` `Firebase Cloud Messaging`
 
-[Repositorio original del equipo](https://github.com/nacho1543/Error-404) *(privado; requiere acceso)*
+[Repositorio original del equipo](https://github.com/nacho1543/Error-404) 
 
 <br />
 
