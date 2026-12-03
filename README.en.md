@@ -111,17 +111,17 @@ Sports store with product search, filters, shopping cart and an admin panel. RES
 </td>
 <td width="50%" valign="top">
 
-### 04 / Task manager
+### 04 / Point of View
 
-<a href="https://github.com/fasfis544/Gestion-de-tareas-base-en-supabase">
-  <img src="assets/projects/tareas.webp" width="100%" alt="Real preview of the Angular and Supabase task manager" />
+<a href="https://redsocialwebfront.vercel.app/">
+  <img src="assets/projects/point-of-view.jpg" width="100%" alt="Point of View home screen showing the post feed and the Create Post button" />
 </a>
 
-Create, search, edit and organize tasks by status. An Angular interface connected to Supabase for persistent storage.
+A Pinterest-inspired social network for sharing images, commenting, liking posts, and browsing profiles. Built as a Programming IV project at UTN Avellaneda.
 
-`Angular` `TypeScript` `Supabase` `HTML` `CSS`
+`Angular` `TypeScript` `NestJS` `MongoDB Atlas`
 
-**[Explore project ↗](https://github.com/fasfis544/Gestion-de-tareas-base-en-supabase)**
+**[Open the social network ↗](https://redsocialwebfront.vercel.app/)**
 
 </td>
 </tr>

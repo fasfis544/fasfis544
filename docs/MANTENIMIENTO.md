@@ -47,8 +47,8 @@ node scripts/update-activity.mjs
   [`docs/capturas/peliculas.png`](https://github.com/fasfis544/FABRICIO-QUIROGA-TP1-PROG4-2026-C2/blob/main/docs/capturas/peliculas.png).
 - SportsWear: miniatura de
   [`docs/capturas/02-tienda.png`](https://github.com/fasfis544/tp-integrador-backend/blob/main/docs/capturas/02-tienda.png).
-- Gestión de tareas: miniatura de la captura publicada en su
-  [README](https://github.com/fasfis544/Gestion-de-tareas-base-en-supabase).
+- Point of View: captura del feed de [la red social](https://redsocialwebfront.vercel.app/)
+  usada en [`assets/projects/point-of-view.jpg`](../assets/projects/point-of-view.jpg).
 
 Las miniaturas pueden recortar las capturas para presentarlas como portada.
 Las imágenes completas y la documentación están en cada proyecto.

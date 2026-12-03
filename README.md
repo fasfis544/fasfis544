@@ -111,17 +111,17 @@ Tienda deportiva con catálogo, filtros, carrito y panel de administración. API
 </td>
 <td width="50%" valign="top">
 
-### 04 / Gestión de tareas
+### 04 / Point of View
 
-<a href="https://github.com/fasfis544/Gestion-de-tareas-base-en-supabase">
-  <img src="assets/projects/tareas.webp" width="100%" alt="Vista previa real del gestor de tareas desarrollado con Angular y Supabase" />
+<a href="https://redsocialwebfront.vercel.app/">
+  <img src="assets/projects/point-of-view.jpg" width="100%" alt="Captura del inicio de Point of View con el feed de publicaciones y el botón Crear publicación" />
 </a>
 
-Aplicación para crear, buscar, editar y organizar tareas por estado. Una interfaz Angular conectada a Supabase para mantener la información persistente.
+Red social inspirada en Pinterest: creá publicaciones con imágenes, comentá, dale me gusta y explorá perfiles. Desarrollada como trabajo práctico de Programación IV en UTN Avellaneda.
 
-`Angular` `TypeScript` `Supabase` `HTML` `CSS`
+`Angular` `TypeScript` `NestJS` `MongoDB Atlas`
 
-**[Explorar proyecto ↗](https://github.com/fasfis544/Gestion-de-tareas-base-en-supabase)**
+**[Abrir la red social ↗](https://redsocialwebfront.vercel.app/)**
 
 </td>
 </tr>
