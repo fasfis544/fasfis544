@@ -66,7 +66,9 @@ Trabajo Final Integrador en UTN Avellaneda, desarrollado en un equipo de cuatro 
 
 `Flutter` `Dart` `Riverpod` `Supabase` `PostgreSQL` `Firebase Cloud Messaging`
 
-[Repositorio original del equipo](https://github.com/nacho1543/Error-404) 
+[Repositorio original del equipo](https://github.com/nacho1543/Error-404)
+
+<img src="assets/projects/el-fogon-de-oro-comparativa.jpg" width="100%" alt="Seis fotos de El Fogón de Oro en un celular: pantalla de inicio con el logo, panel de administración y gestión de reservas" />
 
 <br />
 

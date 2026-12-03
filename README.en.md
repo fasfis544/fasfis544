@@ -74,6 +74,8 @@ A capstone project at UTN Avellaneda, built by a team of four (Grupo Error-404).
 
 [Original team repository](https://github.com/nacho1543/Error-404) *(private; access required)*
 
+<img src="assets/projects/el-fogon-de-oro-comparativa.jpg" width="100%" alt="Six El Fogón de Oro phone mockups showing the startup logo, admin dashboard, and reservation management" />
+
 <br />
 
 ### 02 / Cine Aurora
