@@ -127,6 +127,20 @@ Aplicación para crear, buscar, editar y organizar tareas por estado. Una interf
 </tr>
 </table>
 
+### 05 / Meme Roll
+
+**Un juego de Roblox donde coleccionás memes y armás tu equipo en duelos de subastas.**
+
+<a href="projects/meme-roll/">
+  <img src="projects/meme-roll/capturas/portada.png" width="100%" alt="Portada de Meme Roll con un gato con lentes, monedas y el mural de memes" />
+</a>
+
+Pujá con un presupuesto limitado en partidas 1 contra 1, desbloqueá memes con la ruleta y seguí tu colección en la Wiki del juego.
+
+`Roblox Studio` `Luau` `DataStoreService`
+
+**[Jugar en Roblox ↗](https://www.roblox.com/games/80084656987286/Meme-Roll)** &nbsp; · &nbsp; [Ver el código y las capturas](projects/meme-roll/)
+
 **También en Java:** [Gestión de productos](https://github.com/fasfis544/GestionProductos), una aplicación de escritorio con JavaFX, filtros e importación/exportación de datos.
 
 ---

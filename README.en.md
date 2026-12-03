@@ -127,6 +127,20 @@ Create, search, edit and organize tasks by status. An Angular interface connecte
 </tr>
 </table>
 
+### 05 / Meme Roll
+
+**A Roblox game where you collect memes and build a team through auction duels.**
+
+<a href="projects/meme-roll/">
+  <img src="projects/meme-roll/capturas/portada.png" width="100%" alt="Meme Roll cover with a cat in sunglasses, coins, and the meme collection wall" />
+</a>
+
+Bid on a limited budget in 1v1 matches, unlock memes by spinning the wheel, and track your collection in the in-game Wiki.
+
+`Roblox Studio` `Luau` `DataStoreService`
+
+**[Play on Roblox ↗](https://www.roblox.com/games/80084656987286/Meme-Roll)** &nbsp; · &nbsp; [View source code and screenshots](projects/meme-roll/)
+
 **Also in Java:** [Product management](https://github.com/fasfis544/GestionProductos), a JavaFX desktop application with filters and data import/export.
 
 ---
