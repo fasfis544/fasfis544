@@ -137,7 +137,7 @@ Pujá con un presupuesto limitado en partidas 1 contra 1, desbloqueá memes con 
 
 **[Jugar en Roblox ↗](https://www.roblox.com/games/80084656987286/Meme-Roll)** &nbsp; · &nbsp; [Ver el código y las capturas](projects/meme-roll/)
 
-**También en Java:** [Gestión de productos](https://github.com/fasfis544/GestionProductos), una aplicación de escritorio con JavaFX, filtros e importación/exportación de datos.
+
 
 ---
 
